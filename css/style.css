@@ -47,3 +47,7 @@ button{
     border-radius: 5px;
     margin-top: 10px;
 }
+
+[aria-invalid="true"]{
+    border : 2px solid red;
+}

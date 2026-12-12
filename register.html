@@ -11,18 +11,27 @@
         <h1>Inscription:</h1>
         <div class="nom">
             <label for="nom">Nom:</label>
-            <input type="text" placeholder="Votre Nom" required>
+            <input type="text" id="nom" placeholder="Votre Nom" required>
+            <small class="erreur" id="err-nom"></small>
         </div>
         <div class="email">
             <label for="Email">Email:</label>
-            <input type="email" placeholder="Votre Email" required>
+            <input type="email" id="email" placeholder="Votre Email" required>
+            <small class="erreur" id="err-email"></small>
         </div>
         <div class="password">
             <label for="password">Mot de passe:</label>
-            <input type="password" placeholder="Votre mot de passe" minlength="8" required>
+            <input type="password" id="password" placeholder="Votre mot de passe" minlength="8" required>
+            <small class="erreur" id="err-password"></small>
         </div>
-        <button type="submmit">s'Inscrire</button>
+        <div class="confirm-password">
+            <label for="confirmation">Confirmer le mot de passe:</label>
+            <input type="password" id="confirmation" placeholder="Confirmer le mot de passe" minlength="8" required>
+            <small class="erreur" id="err-confirmation"></small>
+        </div>
+        <button type="submit">s'Inscrire</button>
         <p><a href="login.html">retournez à la page précédente?</a></p>
     </form>
+    <script src="js/validation.js"></script>
 </body>
 </html>
